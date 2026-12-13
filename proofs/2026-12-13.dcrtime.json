@@ -2,19 +2,54 @@
   "digests": [
     {
       "chaininformation": {
-        "chaintimestamp": 0,
+        "chaintimestamp": 1797174313,
         "merklepath": {
-          "Flags": null,
-          "Hashes": null,
-          "NumLeaves": 0
+          "Flags": "AQ==",
+          "Hashes": [
+            [
+              182,
+              34,
+              32,
+              241,
+              84,
+              63,
+              239,
+              69,
+              130,
+              177,
+              242,
+              187,
+              86,
+              211,
+              252,
+              119,
+              116,
+              92,
+              74,
+              75,
+              222,
+              28,
+              164,
+              110,
+              44,
+              165,
+              243,
+              228,
+              5,
+              67,
+              121,
+              20
+            ]
+          ],
+          "NumLeaves": 1
         },
-        "merkleroot": "0000000000000000000000000000000000000000000000000000000000000000",
-        "transaction": "0000000000000000000000000000000000000000000000000000000000000000"
+        "merkleroot": "b62220f1543fef4582b1f2bb56d3fc77745c4a4bde1ca46e2ca5f3e405437914",
+        "transaction": "b0246b7fd3902382eff5251def6ec568f62276e3eb97b1a5aedbb83544f8403d"
       },
       "digest": "b62220f1543fef4582b1f2bb56d3fc77745c4a4bde1ca46e2ca5f3e405437914",
-      "flushtimestamp": 0,
+      "flushtimestamp": 1797174010,
       "result": 1,
-      "servertimestamp": 0
+      "servertimestamp": 1797170400
     }
   ],
   "id": "recompound-track-record",
